@@ -23,9 +23,9 @@ func main() {
 		},
 	}
 
-	jimPointer := &jim
-	jimPointer.updateName("Jimmy")
-	jimPointer.print()
+	// jimPointer := &jim
+	jim.updateName("Jimmy")
+	jim.print()
 }
 
 func (pointerToPerson *person) updateName(newFirstName string) {
