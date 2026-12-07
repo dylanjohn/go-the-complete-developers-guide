@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"io"
 	"net/http"
 	"os"
 )
@@ -13,5 +14,9 @@ func main() {
 		os.Exit(1)
 	}
 
-	fmt.Print(resp)
+	// bs := make([]byte, 1024)
+	// resp.Body.Read(bs)
+	// fmt.Println(string(bs))
+
+	io.Copy(os.Stdout, resp.Body)
 }
